@@ -23,11 +23,12 @@ print("Real part:", x.real)
 print("Imaginary part:", x.imag)
 ```
 ## Output
+```
 Enter real part: 5
 Enter imaginary part: 3
 Complex number: (5+3j)
 Real part: 5.0
 Imaginary part: 3.0
-
+```
 ## Result
 Python program successfully reads two integers, creates a complex number , and then prints the complex number along with its real and imaginary parts.
