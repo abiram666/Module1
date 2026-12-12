@@ -9,19 +9,11 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-a = int(input("Enter real part: "))
-b = int(input("Enter imaginary part: "))
+men_stepped_on_the_moon = input("Enter a string: ")
 
-x = complex(a, b)
-
-print("Complex number:", x)
-print("Real part:", x.real)
-print("Imaginary part:", x.imag)
+print(men_stepped_on_the_moon)
 ## Output
-Enter real part: 5
-Enter imaginary part: 3
-Complex number: (5+3j)
-Real part: 5.0
-Imaginary part: 3.0
+Enter a string: Hello Python
+Hello Python
 ## Result
 successfully solved
